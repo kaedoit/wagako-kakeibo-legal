@@ -4,6 +4,7 @@ iOS アプリ「我が子の家計簿」のプライバシーポリシーと利�
 
 - [プライバシーポリシー](https://kaedoit.github.io/wagako-kakeibo-legal/privacy.html)
 - [利用規約](https://kaedoit.github.io/wagako-kakeibo-legal/terms.html)
+- [サポート](https://kaedoit.github.io/wagako-kakeibo-legal/support.html)
 
 ## このリポジトリについて
 
